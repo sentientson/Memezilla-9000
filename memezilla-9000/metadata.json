@@ -1,0 +1,5 @@
+{
+  "name": "MemeZilla 9000",
+  "description": "A retro 90s-styled meme generator that tracks trending topics on X and turns them into hilarious image memes using Gemini AI.",
+  "requestFramePermissions": []
+}
